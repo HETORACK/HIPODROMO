@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6317109cf95ae88309479678c70e1a4d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - pistaSpline: {fileID: 3677229053311650517, guid: 81a523db72aa67bbf9e394678d549f87, type: 3}
+  - prefabValla: {fileID: 4265643405007639173, guid: 518a231e18e8229b5a5fec728af42d50, type: 3}
+  - prefabLodo: {fileID: 7568350805656964343, guid: bd0a766e83aa30b4ab3ed8edb0f53665, type: 3}
+  - prefabPiedra: {fileID: 7533433371399841255, guid: 8b1c56772e56b91c99d00afba3082535, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
